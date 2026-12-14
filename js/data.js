@@ -3,6 +3,17 @@
 // video es opcional. Usa un archivo MP4/WebM o un enlace HTTPS de inserción.
 const PRODUCTOS = [
   {
+    id: "toldo-plegable",
+    nombre: "Toldo plegable 3x3",
+    categoria: "Hogar",
+    precio: 120.00,
+    precioMayor: 100.00,
+    imagen: "img/toldoPlegable.webp",
+    video: "img/video-toldoPlegable.mp4",
+    descripcion: "Toldo plegable de 3 x 3 m, fácil de armar y transportar. Ideal para ferias, eventos, playa o patio.",
+    nuevo: true
+  },
+  {
     id: "organizador",
     nombre: "Organizador multiuso",
     categoria: "Hogar",

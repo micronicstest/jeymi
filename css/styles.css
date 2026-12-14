@@ -177,9 +177,7 @@ dialog::backdrop { background: #0b0b0b88; }
 .detail-copy .eyebrow { margin: 0; }
 .detail-copy > p:not(.eyebrow, .product-price) { color: var(--muted); }
 .detail-status { min-height: 1.3rem; font-size: .8rem; }
-.video-preview { padding: .75rem; }
-.video-preview summary { font-size: .9rem; font-weight: 700; }
-.product-video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: .5rem; border: 0; }
+.product-video { display: block; width: 100%; max-height: 60vh; aspect-ratio: 16 / 9; margin-top: .5rem; border: 0; background: #000; }
 .cart-dialog { position: fixed; inset: 0 0 0 auto; width: min(100%, 450px); height: 100dvh; max-height: none; max-width: none; margin: 0; overflow: hidden; }
 .cart-layout { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; }
 .cart-heading, .cart-summary { padding: 1rem; }

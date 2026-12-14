@@ -184,18 +184,8 @@ function showProduct(product) {
   const media = element("div", "detail-media");
   media.append(image(product.imagen, product.nombre));
   const video = videoPlayer(product.video, "Video de " + product.nombre);
-  if (video) {
-    const preview = element("details", "video-preview");
-    preview.append(element("summary", "", "Ver video del producto"));
-    preview.addEventListener("toggle", () => {
-      if (preview.open) preview.append(video);
-      else {
-        if (video.tagName === "VIDEO") video.pause();
-        video.remove();
-      }
-    });
-    media.append(preview);
-  }
+  // El video se muestra junto a la imagen; al cerrar el detalle se elimina y deja de reproducirse.
+  if (video) media.append(video);
 
   const copy = element("div", "detail-copy");
   const title = element("h2", "", product.nombre);
